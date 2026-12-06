@@ -4,7 +4,7 @@
  *  - ostatné súbory: hneď z pamäte, na pozadí sa stiahne novšia verzia
  * Pri zmene zoznamu SHELL zvýšte VERSION.
  */
-const VERSION = 'podbranc-v1';
+const VERSION = 'podbranc-v2';
 const SHELL = [
   './',
   'index.html',

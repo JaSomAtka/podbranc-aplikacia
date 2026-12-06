@@ -45,10 +45,10 @@
       { "label": "Futbal – TJ Podbranč", "url": "https://www.podbranc.sk/futbal", "icon": "ball" },
       { "label": "Fotogaléria", "url": "https://www.podbranc.sk/fotogalerie", "icon": "image" },
       { "label": "Spoznajte Podbranč", "sub": "Hrad Branč, náučný chodník", "url": "https://www.podbranc.sk/9959/zrucanina-hradu-branc", "icon": "hill" },
-      { "label": "Cintoríny a pohreby", "url": "https://www.podbranc.sk/p/10112/cintorin.html", "icon": "leaf" }
+      { "label": "Cintoríny a pohreby", "url": "https://www.podbranc.sk/10112/cintorin", "icon": "leaf" }
     ]
   },
   "wasteInfo": "Komunálny odpad sa vyváža každý druhý štvrtok (v nepárnom týždni), triedený odpad raz za mesiac.",
-  "wasteUrl": "https://www.podbranc.sk/p/10097/zber-odpadu.html",
+  "wasteUrl": "https://www.podbranc.sk/10097/zber-odpadu",
   "podnetUrl": "https://www.podbranc.sk/podnety-a-otazky/pridat"
 }

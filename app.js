@@ -333,7 +333,7 @@ function spravy() {
           ${h.firstSeen ? `<span class="pill">Pridané ${numDate(new Date(h.firstSeen))}</span>` : ''}
           <div class="prose">${h.paragraphs.map((p) => `<p>${esc(p)}</p>`).join('')}</div>
         </article>`).join('') || '<p class="card pad muted">Momentálne nie sú žiadne hlásenia.</p>'}
-       ${extLink('https://www.podbranc.sk/p/9960/hlasenia-obecneho-rozhlasu.html', 'Hlásenia na webe obce')}`
+       ${extLink('https://www.podbranc.sk/9960/hlasenia-obecneho-rozhlasu', 'Hlásenia na webe obce')}`
     : S.feed.news.map((n) => `<article class="card pad stack" style="gap:8px">
         <div style="display:flex;gap:12px;align-items:flex-start">
           <div class="col" style="gap:4px">
