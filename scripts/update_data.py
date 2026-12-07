@@ -3,7 +3,7 @@
 
 Zdroje:
   - RSS noviniek            https://www.podbranc.sk/rss
-  - Hlásenia rozhlasu       https://www.podbranc.sk/p/9960/hlasenia-obecneho-rozhlasu.html
+  - Hlásenia rozhlasu       https://www.podbranc.sk/9960/hlasenia-obecneho-rozhlasu
   - Kalendár udalostí       https://www.podbranc.sk/kalendar
 
 Súbor sa prepíše len vtedy, keď sa údaje zmenili. Ak niektorý zdroj zlyhá,
@@ -14,6 +14,7 @@ Potrebuje len štandardnú knižnicu Pythonu (3.9+).
 """
 import hashlib
 import json
+import os
 import re
 import sys
 import urllib.request
@@ -113,17 +114,31 @@ def parse_news(xml_text):
 
 
 # ------------------------------------------------------- hlásenia rozhlasu (HTML)
+SEPARATOR = re.compile(r"^[-–—_=*\s]{3,}$")
+
+
 def parse_hlasenia(page, previous):
-    m = re.search(r'<article[^>]*tiny-body[^>]*>.*?<div dir="auto">(.*?)</div>\s*</article>', page, re.S)
+    # Obsah stránky je v <article class="... tiny-body">. Vnútorné HTML sa mení podľa toho,
+    # odkiaľ obec text vloží (odseky <p>, bloky <div>…), preto sa nespoliehame na konkrétne
+    # značky: text sa rozdelí na odseky a hlásenia sa oddelia riadkom z pomlčiek („----“) alebo <hr>.
+    m = re.search(r"<article[^>]*\btiny-body\b[^>]*>(.*?)</article>", page, re.S)
     if not m:
         raise ValueError("na stránke sa nenašiel obsah hlásení")
+    body = re.sub(r"<button\b.*?</button>", "", m.group(1), flags=re.S)  # tlačidlo „Prečítať“
+    body = re.sub(r"<hr\b[^>]*>", "<p>----</p>", body)
     known = {h["id"]: h.get("firstSeen") for h in previous}
     # Pri úplne prvom spustení nepoznáme dátum pridania – nechá sa prázdny.
     seen_now = now_iso() if previous else None
-    blocks = re.split(r"<p[^>]*>(?:\s|&nbsp;|<br\s*/?>)*[-–—]{3,}(?:\s|&nbsp;)*</p>|<hr[^>]*>", m.group(1))
+    blocks, cur = [], []
+    for para in paragraphs(body):
+        if SEPARATOR.match(para):
+            blocks.append(cur)
+            cur = []
+        else:
+            cur.append(para)
+    blocks.append(cur)
     out = []
-    for block in blocks:
-        paras = paragraphs(block)
+    for paras in blocks:
         if not paras:
             continue
         hid = hashlib.sha1("\n".join(paras).encode("utf-8")).hexdigest()[:12]
@@ -185,6 +200,8 @@ def main():
         except Exception as exc:  # zdroj zlyhal – ponecháme posledné známe údaje
             errors.append(f"{key}: {exc}")
             print(f"VAROVANIE – {key}: {exc}", file=sys.stderr)
+            if os.environ.get("GITHUB_ACTIONS"):  # zobrazí sa ako žlté upozornenie v záložke Actions
+                print(f"::warning title=Zdroj {key} zlyhal::{exc}")
 
     changed = any(feed[k] != previous.get(k) for k in SOURCES)
     if not changed and OUT.exists():
