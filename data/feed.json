@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-07T21:37:59Z",
+ "updated": "2026-12-08T20:38:44Z",
  "news": [
+  {
+   "id": "145838",
+   "title": "Upravené úradné hodiny",
+   "text": "OÚ Podbranč počas sviatkov 2026",
+   "url": "https://www.podbranc.sk/novinka/145838/n",
+   "image": "https://www.podbranc.sk/data/news/podbranc.sk/2026/snimka_obrazovky_2026-12-08_115751_03ea46_md.png",
+   "date": "2026-12-08T10:56:00Z"
+  },
   {
    "id": "145046",
    "title": "Svätý Mikuláš",
@@ -72,14 +80,6 @@
    "url": "https://www.podbranc.sk/novinka/144434/n",
    "image": "https://www.podbranc.sk/data/news/podbranc.sk/2026/snimka_obrazovky_2026-12-04_095306_303b84_md.png",
    "date": "2026-10-16T08:56:00Z"
-  },
-  {
-   "id": "144274",
-   "title": "e-Faktúra",
-   "text": "OZNAM",
-   "url": "https://www.podbranc.sk/novinka/144274/n",
-   "image": "https://www.podbranc.sk/data/news/podbranc.sk/2026/snimka_obrazovky_2026-11-16_101603_93a474_md.png",
-   "date": "2026-10-15T07:57:00Z"
   }
  ],
  "hlasenia": [
