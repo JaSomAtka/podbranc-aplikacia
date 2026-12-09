@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T20:38:44Z",
+ "updated": "2026-12-09T19:10:16Z",
  "news": [
   {
    "id": "145838",
@@ -84,6 +84,13 @@
  ],
  "hlasenia": [
   {
+   "id": "63445030b04a",
+   "paragraphs": [
+    "V piatok 11.12.2026 bude zber triedeného odpadu SKLO, PLASTY a KOV"
+   ],
+   "firstSeen": "2026-12-09T19:10:15Z"
+  },
+  {
    "id": "75390118bcd8",
    "paragraphs": [
     "Pošta Sobotište oznamuje úpravu hodín v dňoch 9. 12. ( v stredu) - bude zatvorená a 10. 12. ( štvrtok) - bude otvorená od 8:00 - 17:00 hod s prestávkou od 13:00 - 14:00 hod."
@@ -101,20 +108,6 @@
    "id": "9bb0eab6382f",
    "paragraphs": [
     "JDS v Podbranči pozýva svojich členov na členskú schôdzu, ktorá sa bude konať v stredu, 9.12.2026 o 14.hod. v hasičskej zbrojnici v Majeričkách."
-   ],
-   "firstSeen": "2026-12-07T21:37:58Z"
-  },
-  {
-   "id": "ea2d94a58dc8",
-   "paragraphs": [
-    "V pondelok 7. 12. 2026 budú obecné potraviny otvorené len do 10:00 hod. Od 14:00 hod. bude predajňa zatvorená."
-   ],
-   "firstSeen": "2026-12-07T21:37:58Z"
-  },
-  {
-   "id": "52c482849a5b",
-   "paragraphs": [
-    "Obecný úrad bude v pondelok 7.12.2026 od 13:00 hod. zatvorený."
    ],
    "firstSeen": "2026-12-07T21:37:58Z"
   },
