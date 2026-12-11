@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:43:20Z",
+ "updated": "2026-12-11T17:14:43Z",
  "news": [
   {
    "id": "145838",
@@ -91,18 +91,11 @@
    "firstSeen": "2026-12-09T19:10:15Z"
   },
   {
-   "id": "75390118bcd8",
+   "id": "d514ef298b09",
    "paragraphs": [
-    "Pošta Sobotište oznamuje úpravu hodín v dňoch 9. 12. ( v stredu) - bude zatvorená a 10. 12. ( štvrtok) - bude otvorená od 8:00 - 17:00 hod s prestávkou od 13:00 - 14:00 hod."
+    "Poľovnícke združenie vlastníkov poľovných pozemkov týmto oznamuje, že dňa 12. 12. 2026 sa bude konať spoločná poľovačka na diviaky v lokalitách Jurčecký kopec, Chorvátske a Hlboče. Z tohto dôvodu upozorňujeme občanov, aby sa v tento deň a v týchto lokalitách nezdržiavali. PRE POČASIE ZRUŠENÉ!!"
    ],
-   "firstSeen": "2026-12-07T21:37:58Z"
-  },
-  {
-   "id": "477866feded4",
-   "paragraphs": [
-    "Poľovnícke združenie vlastníkov poľovných pozemkov týmto oznamuje, že dňa 12. 12. 2026 sa bude konať spoločná poľovačka na diviaky v lokalitách Jurčecký kopec, Chorvátske a Hlboče. Z tohto dôvodu upozorňujeme občanov, aby sa v tento deň a v týchto lokalitách nezdržiavali."
-   ],
-   "firstSeen": "2026-12-07T21:37:58Z"
+   "firstSeen": "2026-12-11T17:14:42Z"
   },
   {
    "id": "dbc442df60cd",
@@ -120,7 +113,7 @@
   {
    "id": "43212",
    "title": "Vývoz triedeného odpadu",
-   "sub": "Dnes",
+   "sub": "Prebieha",
    "date": "2026-12-11",
    "start": "2026-12-11T05:00:00Z",
    "url": "https://www.podbranc.sk/kalendar/43212/vyvoz-triedeneho-odpadu",
