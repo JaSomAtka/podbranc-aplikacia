@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T17:14:43Z",
+ "updated": "2026-12-12T08:52:45Z",
  "news": [
   {
    "id": "145838",
@@ -110,15 +110,6 @@
   }
  ],
  "events": [
-  {
-   "id": "43212",
-   "title": "Vývoz triedeného odpadu",
-   "sub": "Prebieha",
-   "date": "2026-12-11",
-   "start": "2026-12-11T05:00:00Z",
-   "url": "https://www.podbranc.sk/kalendar/43212/vyvoz-triedeneho-odpadu",
-   "category": "odpad"
-  },
   {
    "id": "44454",
    "title": "Vývoz komunálneho odpadu",
@@ -243,6 +234,15 @@
    "date": "2027-04-08",
    "start": "2027-04-08T04:00:00Z",
    "url": "https://www.podbranc.sk/kalendar/55907/vyvoz-komunalneho-odpadu",
+   "category": "odpad"
+  },
+  {
+   "id": "55881",
+   "title": "Vývoz triedeného odpadu",
+   "sub": "sklo, plasty a kov",
+   "date": "2027-04-09",
+   "start": "2027-04-09T04:00:00Z",
+   "url": "https://www.podbranc.sk/kalendar/55881/vyvoz-triedeneho-odpadu",
    "category": "odpad"
   }
  ]
