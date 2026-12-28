@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:24:12Z",
+ "updated": "2026-12-28T10:52:37Z",
  "news": [
   {
    "id": "146558",
@@ -84,26 +84,18 @@
  ],
  "hlasenia": [
   {
+   "id": "634853c647d9",
+   "paragraphs": [
+    "Upozorňujeme občanov, že odvoz komunálneho odpadu sa uskutoční v stredu, 30.12. Vývoz 31.12. sa ruší."
+   ],
+   "firstSeen": "2026-12-28T10:52:36Z"
+  },
+  {
    "id": "8057b62298ed",
    "paragraphs": [
     "Upozorňujeme užívateľov skupinového vodovou na Podzámku, že na základe vykonaných opatrení a kontrolného rozboru vody bolo preukázané, že voda zo skupinového vodovou Podzámok spĺňa všetky hygienické a kvalitatívne požiadavky na pitnú vodu . Dôvody, pre ktoré bol dočasný zákaz vydaný, týmto pominuli."
    ],
    "firstSeen": "2026-12-22T18:24:11Z"
-  },
-  {
-   "id": "088299d7855d",
-   "paragraphs": [
-    "Evanjelický cirkevný zbor Sobotište oznamuje, že 4. adventná večiereň sa dnes, 22.12., na Podbranči nekoná.",
-    "Najbližšie Služby Božie na Podbranči sa budú konať v piatok, 25.12., o 9.00 hod."
-   ],
-   "firstSeen": "2026-12-22T11:52:09Z"
-  },
-  {
-   "id": "3c1dda495f31",
-   "paragraphs": [
-    "Poľovnícke združenie vlastníkov poľovných pozemkov týmto oznamuje, že dňa 26.12.2026 sa bude konať spoločná poľovačka na diviaky v lokalitách Švrčkov Jarok až Končitých Mlyn a Drínový Vršek až Starý hrad. Z tohto dôvodu upozorňujeme občanov, aby sa v týchto lokalitách nezdržiavali."
-   ],
-   "firstSeen": "2026-12-21T07:26:49Z"
   },
   {
    "id": "fc81c7532eaa",
