@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:41:47Z",
+ "updated": "2027-01-01T02:56:54Z",
  "news": [
   {
    "id": "146558",
@@ -106,15 +106,6 @@
   }
  ],
  "events": [
-  {
-   "id": "44455",
-   "title": "Vývoz komunálneho odpadu",
-   "sub": "Prebieha",
-   "date": "2026-12-31",
-   "start": "2026-12-31T06:00:00Z",
-   "url": "https://www.podbranc.sk/kalendar/44455/vyvoz-komunalneho-odpadu",
-   "category": "odpad"
-  },
   {
    "id": "55893",
    "title": "Vývoz komunálneho odpadu",
@@ -239,6 +230,15 @@
    "date": "2027-04-11",
    "start": "2027-04-11T13:30:00Z",
    "url": "https://www.podbranc.sk/kalendar/55900/dospeli-tj-podbranc-vs",
+   "category": "podujatia"
+  },
+  {
+   "id": "55901",
+   "title": "Dospelí - TJ Družstevník Vrádište vs TJ Podbranč",
+   "sub": "",
+   "date": "2027-04-17",
+   "start": "2027-04-17T14:00:00Z",
+   "url": "https://www.podbranc.sk/kalendar/55901/dospeli-tj-druzstevnik-vradiste-vs-tj-podbranc",
    "category": "podujatia"
   }
  ]
